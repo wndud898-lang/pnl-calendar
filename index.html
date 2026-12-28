@@ -1,0 +1,8 @@
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=robots content=noindex><meta name=theme-color content="#ffffff">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self';connect-src 'self' https://api.github.com https://raw.githubusercontent.com;img-src 'self';manifest-src 'self';worker-src 'self';form-action 'none';base-uri 'none'">
+<title>수익 달력</title><link rel=manifest href=app.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><link rel=stylesheet href=app.css>
+<h1>모의투자 수익 달력</h1><div id=m role=status>여는 중입니다</div>
+<div id=i hidden><button id=ins type=button hidden>앱으로 설치</button><a id=cr hidden>크롬에서 열어 설치하기</a><span id=tip hidden>설치: 오른쪽 위 ⋮ → 홈 화면에 추가</span></div><button id=fp type=button hidden>지문으로 열기</button>
+<form id=f hidden><label for=p>앱 암호</label><input id=p type=password autocomplete=current-password required><button>열기</button></form>
+<div id=c hidden><div id=n hidden></div><div class=bar><button id=a>◀</button><b id=t></b><button id=z>▶</button><select id=k aria-label="계좌 고르기"></select></div><div class=sum id=s></div><div class=g id=g></div><div id=x></div>
+<p>빨강은 수익, 파랑은 손해입니다. 날짜를 누르면 계좌별·종목별 손익이 나옵니다. 종목 옆 금액은 그날 하루 손익이고, 괄호 안 %는 산 가격과 비교한 것입니다.<br>그날 평가액이 전날보다 얼마나 변했는지이며, 아직 팔지 않은 종목의 손익과 비용도 들어 있습니다. 미국 장은 한국 시간으로 끝난 날(다음 날 새벽)에 적습니다. 전부 가상 기록입니다.</p><button id=lk type=button hidden></button></div><script src=app.js></script></html>
