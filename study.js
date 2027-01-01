@@ -130,7 +130,7 @@ function submit() {
   const need = !a.side ? '산다와 안 산다 중 하나를 골라 주세요.' : !(a.text || '').trim() ? '이유를 한 줄 적어 주세요.' : a.side == 'buy' && (s === null || q === null) ? '손절선과 수량을 숫자로 적어 주세요.' : '';
   if (need) { el('need').textContent = need; return; }
   a.r.side = (a.side == 'buy') == (it.ans == 'buy');
-  if (it.ans == 'buy' && a.side == 'buy') { a.r.stop = near(s, it.stop, .01); a.r.qty = Math.abs(q - it.q) <= Math.max(isUS(it) ? 0 : 1, it.q * .05) + 1e-9 && !(it.q >= 1 && q <= 0); }
+  if (it.ans == 'buy' && a.side == 'buy') { a.r.stop = near(s, it.stop, .01); a.r.qty = Math.abs(q - it.q) <= Math.max(isUS(it) || it.q < 5 ? 0 : 1, it.q * .05) + 1e-9; }
   result();
 }
 
