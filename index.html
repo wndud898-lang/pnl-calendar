@@ -1,0 +1,11 @@
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=robots content=noindex><meta name=theme-color content="#F3F5F7" media="(prefers-color-scheme:light)"><meta name=theme-color content="#11161B" media="(prefers-color-scheme:dark)">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self';connect-src 'self' https://api.github.com https://raw.githubusercontent.com;img-src 'self';manifest-src 'self';worker-src 'self';form-action 'none';base-uri 'none'">
+<title>모의투자</title><link rel=manifest href=app.webmanifest><link rel=icon href=icon2-192.png><link rel=apple-touch-icon href=icon2-192.png><link rel=stylesheet href=app.css>
+<h1 id=h>모의투자 수익 달력</h1><div id=m role=status>여는 중이에요</div>
+<div id=i hidden><button id=ins type=button hidden>앱으로 설치</button><a id=cr hidden>크롬에서 열어 설치하기</a><span id=tip hidden>설치: 크롬의 ⋮ 메뉴 → 홈 화면에 추가</span></div><button id=fp type=button hidden>지문으로 열기</button>
+<form id=f hidden><label for=p>앱 암호</label><input id=p type=password autocomplete=current-password required><button>열기</button></form>
+<div id=c hidden><nav role=tablist><button id=t-cal type=button role=tab aria-controls=cal>수익 달력</button><button id=t-st type=button role=tab aria-controls=st>매매 연습<i id=left hidden></i></button></nav>
+<section id=cal role=tabpanel><div id=n hidden></div><!--cal--><div class=bar><button id=a>◀</button><b id=t></b><button id=z>▶</button><select id=k aria-label="계좌 고르기"></select></div><div class=sum id=s></div><div class=g id=g></div><div id=x></div>
+<p>빨강은 수익, 파랑은 손해예요. 날짜를 누르면 계좌별·종목별 손익이 나와요. 종목 옆 금액은 그날 하루 손익이고, 괄호 안 %는 산 가격과 비교한 거예요.<br>달력 금액은 그날 평가액이 전날보다 얼마나 변했는지예요. 아직 팔지 않은 종목의 손익과 비용도 들어 있어요. 미국 장은 한국 시간으로 끝난 날(다음 날 새벽)에 적어요. 전부 가상 기록이에요.</p><!--/cal--></section>
+<section id=st role=tabpanel hidden></section>
+<button id=lk type=button hidden></button></div><script src=calendar.js></script><script src=study.js></script><script src=app.js></script></html>
